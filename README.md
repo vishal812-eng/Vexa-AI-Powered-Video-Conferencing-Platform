@@ -190,8 +190,6 @@ The project is currently being improved to make it more reliable, polished, and 
 
 **Vishal**
 
-B.Tech Computer Science and Engineering (AI & ML)
-
 GitHub: [vishal812-eng](https://github.com/vishal812-eng)
 
 ---
